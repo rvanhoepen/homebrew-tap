@@ -10,8 +10,8 @@ class Harpeek < Formula
     depends_on macos: :sonoma
 
     on_arm do
-      url "https://github.com/rvanhoepen/harpeek/releases/download/v0.1.0/harpeek-macos-arm64.tar.gz"
-      sha256 "9747373016779f7c345bb05a1474bed2a82e394986a0ea47d8ca9405a2bedf23"
+      url "https://github.com/rvanhoepen/harpeek/releases/download/v0.1.1/harpeek-macos-arm64.tar.gz"
+      sha256 "8de2add21c979e7a811833abad32389e4f9107672ace4831d70227ccd20ac21a"
     end
   end
 
@@ -19,8 +19,8 @@ class Harpeek < Formula
     depends_on arch: :x86_64
 
     on_intel do
-      url "https://github.com/rvanhoepen/harpeek/releases/download/v0.1.0/harpeek-linux-x86_64.tar.gz"
-      sha256 "220b017bc101a397ef9d83aa7ba71e49bd698837031cec87c3c946aa9afb9e7c"
+      url "https://github.com/rvanhoepen/harpeek/releases/download/v0.1.1/harpeek-linux-x86_64.tar.gz"
+      sha256 "64a6a250a0c4eafe6f3198bd1f55755b16bfc26f0bbb8320ca53cb2550544ec4"
     end
   end
 
